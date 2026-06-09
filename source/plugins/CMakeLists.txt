@@ -4,3 +4,5 @@ add_subdirectory(CustomThumbnail)
 add_subdirectory(Events)
 add_subdirectory(Gradients)
 add_subdirectory(Particles)
+add_subdirectory(RGBParade)
+
